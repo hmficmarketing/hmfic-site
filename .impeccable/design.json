@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "title": "Design System: HMFIC Marketing",
+  "extensions": {
+    "colorMeta": {
+      "signal-red": {"role":"primary","displayName":"Signal Red","canonical":"#E5393A","tonalRamp":["#3a0e0e","#6b1a1b","#9c2627","#c0252a","#e5393a","#ec6465","#f29091","#f9d4d4"]},
+      "signal-red-deep": {"role":"primary","displayName":"Signal Red Deep","canonical":"#C0252A","tonalRamp":["#2e0b0c","#561416","#7f1d20","#a12026","#c0252a","#d25257","#e2898c","#f4d3d4"]},
+      "night": {"role":"neutral","displayName":"Night","canonical":"#0C0C0C","tonalRamp":["#0c0c0c","#141414","#1a1a1a","#2b2b2b","#444444","#6b6b6b","#ddd9d4","#fafaf8"]},
+      "paper": {"role":"neutral","displayName":"Paper","canonical":"#FAFAF8","tonalRamp":["#1a1a1a","#444444","#6b6b6b","#a8a5a1","#ddd9d4","#f4f3f0","#f8f7f5","#fafaf8"]}
+    },
+    "typographyMeta": {
+      "display": {"displayName":"Display","purpose":"Hero h1, uppercase Barlow Condensed 900."},
+      "headline": {"displayName":"Headline","purpose":"Section h2."},
+      "label": {"displayName":"Label","purpose":"DM Mono proof lines, form labels, stat captions, footer."}
+    },
+    "shadows": [
+      {"name":"photo-lift","value":"0 16px 56px rgba(0,0,0,0.18)","purpose":"About headshot."},
+      {"name":"red-glow-hover","value":"0 8px 32px rgba(229,57,58,0.4)","purpose":"Primary button hover."},
+      {"name":"red-halo","value":"0 0 60px rgba(229,57,58,0.07)","purpose":"Scarcity panel."}
+    ],
+    "motion": [
+      {"name":"ease-standard","value":"0.25s cubic-bezier(0.4, 0, 0.2, 1)","purpose":"State transitions."},
+      {"name":"fade-in-scroll","value":"0.65s cubic-bezier(0.4, 0, 0.2, 1), translateY(24px)","purpose":"Scroll reveal."},
+      {"name":"btn-pulse","value":"2.8s ease-in-out infinite","purpose":"Idle primary CTA pulse."}
+    ],
+    "breakpoints": [
+      {"name":"lg","value":"1024px"},{"name":"md","value":"768px"},{"name":"form","value":"600px"},{"name":"sm","value":"480px"}
+    ]
+  },
+  "components": [
+    {"name":"Primary Button","kind":"button","refersTo":"button-primary","description":"Red condensed uppercase CTA.","html":"<button class=\"ds-btn-primary\">Apply to work with me</button>","css":".ds-btn-primary{background:#E5393A;color:#FAFAF8;border:1.5px solid #E5393A;border-radius:4px;padding:15px 34px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s cubic-bezier(.4,0,.2,1)}.ds-btn-primary:hover{background:#C0252A;border-color:#C0252A;transform:translateY(-2px);box-shadow:0 8px 32px rgba(229,57,58,.4)}.ds-btn-primary:focus-visible{outline:2px solid #FAFAF8;outline-offset:2px}"},
+    {"name":"Ghost Button","kind":"button","refersTo":"button-ghost","description":"Secondary action on dark.","html":"<button class=\"ds-btn-ghost\">See the work</button>","css":".ds-btn-ghost{background:#0C0C0C;color:#FAFAF8;border:1.5px solid rgba(255,255,255,.25);border-radius:4px;padding:15px 34px;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s}.ds-btn-ghost:hover{border-color:#FAFAF8;background:rgba(255,255,255,.06)}"},
+    {"name":"Text Field","kind":"input","refersTo":"input-field","description":"Dark-surface form field.","html":"<div style=\"background:#0C0C0C;padding:16px\"><input class=\"ds-input\" placeholder=\"Your name\"></div>","css":".ds-input{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:14px 18px;color:#FAFAF8;font-family:'DM Sans',sans-serif;font-size:.93rem;outline:none;transition:border-color .25s}.ds-input:focus{border-color:#E5393A;background:rgba(229,57,58,.04)}"},
+    {"name":"Featured Card","kind":"card","refersTo":"card-featured","description":"Dark card with red left bar.","html":"<div class=\"ds-card\"><h3>Paid ads</h3><p>One operator, no handoff.</p></div>","css":".ds-card{position:relative;background:#141414;color:#FAFAF8;padding:44px 36px;border-radius:10px;border-left:3px solid #E5393A}.ds-card h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.35rem;margin-bottom:14px}.ds-card p{color:rgba(255,255,255,.55);font-weight:300;font-size:.93rem;line-height:1.7}"}
+  ],
+  "narrative": {
+    "northStar": "The Operator's Desk",
+    "overview": "One person runs the whole account, and the site looks like it. It is blunt and unpadded: a near-black stage, loud condensed uppercase headlines, one red that means \"act here\", and plain light body copy.",
+    "keyCharacteristics": ["Alternating near-black and warm off-white bands, one red accent.","Condensed 900-weight uppercase display type over light-weight DM Sans body.","Small 4px corners on controls, 10px on grouped containers.","Tonal layering and 1px hairlines for structure; shadows are rare and reactive.","Mobile-first behavior: single column below 768px, full-width stacked CTAs."],
+    "rules": [
+      {"name":"The One Signal Rule","body":"Red marks the action or the number that matters. It is never a large flat background for a section.","section":"colors"},
+      {"name":"The Two-Pole Rule","body":"Surfaces are either Night-family or Paper-family. No mid-tone fills, no third hue.","section":"colors"},
+      {"name":"The Condensed Shout Rule","body":"Display and headline levels are always Barlow Condensed, uppercase, weight 900 with tight leading.","section":"typography"},
+      {"name":"The Quiet Body Rule","body":"Supporting copy stays light (300) and muted; emphasis comes from the display face.","section":"typography"},
+      {"name":"The Flat-Until-Pointed Rule","body":"Surfaces are flat at rest; shadow and lift appear on the primary CTA hover only.","section":"elevation"}
+    ],
+    "dos": ["Do use Signal Red (#E5393A) for the single primary action in view, plus numerals and thin rules.","Do set headlines in Barlow Condensed 900 uppercase.","Do note white on Signal Red measures about 4.0:1 (below AA 4.5:1); known issue, token unchanged."],
+    "donts": ["Don't fill whole sections with red or add a second accent hue.","Don't use soft gray drop shadows on cards.","Don't reuse the drifted rgba(192,57,43) red."]
+  }
+}
