@@ -371,19 +371,13 @@ h3 { font-size: clamp(1.1rem, 2vw, 1.4rem); }
 }
 
 @media (max-width: 768px) {
-  .hero:has(.hero-split) { padding: calc(var(--nav-h) + 40px) 0 72px; }
-  .hero:has(.hero-split) { padding-top: calc(var(--nav-h) + 24px); }
+  .hero:has(.hero-split) { padding: calc(var(--nav-h) + 24px) 0 72px; }
   .hero-split { grid-template-columns: 1fr; gap: 0; }
-  /* Phone: copy children join the grid so the headshot can sit under the buttons, before the long paragraph */
-  .hero-copy { display: contents; }
-  .hero-split > .hero-photo { order: 1; margin-bottom: 28px; display: flex; align-items: center; gap: 14px; }
-  .hero-photo img { width: 56px; height: 56px; aspect-ratio: 1 / 1; border-radius: 50%; flex: none; }
-  .hero-photo::after { display: none; }
-  .hero-photo figcaption { position: static; gap: 2px; }
-  .hero-photo figcaption strong { font-size: 1.05rem; }
-  .hero-photo figcaption span { font-size: 0.85rem; }
-  .hero-copy .hero-badge { justify-self: start; }
-  .hero-copy .hero-ctas { margin-bottom: 28px; }
+  /* Phone: no photo (Matt 12-02); long paragraph drops below the buttons so Apply is on the first screen */
+  .hero-photo { display: none; }
+  .hero-copy { display: flex; flex-direction: column; }
+  .hero-copy .hero-badge { align-self: flex-start; }
+  .hero-copy .hero-ctas { order: 1; margin-bottom: 32px; }
   .hero-copy .hero-sub { order: 2; margin-bottom: 0; }
   .hero-split .hero-headline { font-size: clamp(2.3rem, 11vw, 3.2rem); }
 }
